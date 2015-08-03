@@ -1,6 +1,6 @@
 **Zoosystem Publications**
 
-The following is a list of publications prepared using the Zoosystem toolbox.
+The following is a list of publications prepared using the Zoosystem toolbox. Please contact us if you would like your publication added to this list. 
 
 **2015**
 
