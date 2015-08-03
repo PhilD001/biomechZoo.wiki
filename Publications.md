@@ -2,8 +2,9 @@
 
 The following is a list of publications prepared using the Zoosystem toolbox. 
 
-Kothari A, Dixon PC, Stebbins J, Zavatsky AB, Theologis T. The relationship between quality
-of life and foot function in children with flexible flatfeet. Gait & Posture. 2015. 41(3):786–790.
+
+_Kothari A, Dixon PC, Stebbins J, Zavatsky AB, Theologis T. The relationship between quality_
+_of life and foot function in children with flexible flatfeet. Gait & Posture. 2015. 41(3):786–790._
 
 Dixon PC, Stebbins J, Theologis T, Zavatsky AB. Ground reaction forces and lower-limb
 joint kinetics of turning gait in typically developing children. Journal of Biomechanics. 2014.
