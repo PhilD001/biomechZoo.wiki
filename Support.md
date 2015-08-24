@@ -1,1 +1,7 @@
-Users interested in instructional seminars at their home institutions or via the web can contact philippe.dixon@gmail.com
+**Getting Started**
+
+The Zoosystem download contains a number of files to help the user get started with the toolbox. Users may wish to start by reading the powerpoint presentation and conference poster, both found under the 'Help Files' sub folder of the toolbox. Afterwards, users can explore the toolbox using the accompanying sample dataset (~/sample study) and sample processing m-file (~/Help Files/zoo_process_example.m'). Additional help may be obtained by contacting the main author.
+
+**Additional Support**
+
+Users interested in additional support via instructional seminars at their home institutions or via the web can contact philippe.dixon@gmail.com
