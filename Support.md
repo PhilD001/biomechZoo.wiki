@@ -1,0 +1,1 @@
+Users interested in instructional seminars at their home institutions or via the web can contact philippe.dixon@gmail.com
