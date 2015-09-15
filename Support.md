@@ -4,4 +4,4 @@ The Zoosystem download contains a number of files to help the user get started w
 
 **Additional Support**
 
-Users interested in additional support via instructional seminars at their home institutions or via the web can contact philippe.dixon@gmail.com
+Users interested in additional support via instructional seminars at their home institutions or via the web can contact philippe dot dixon at gmail dot com
