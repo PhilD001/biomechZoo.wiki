@@ -21,7 +21,11 @@ e.g.3: Adding the code 'zsave(fl{i},data,'my details') when called by the functi
 
 Please report any bugs to philippe dot dixon at gmail dot com
 
-<b>July 2015; The zoosystem v1.2<b>
+<b>July 2015: Improving help<b>
 
-This update rolls out a number of significant changes to the zoosystem m-files and help files making it easier for users to get off the ground with the zoosystem on their own. Users are invited to explore the sample data, updated exercises, and power-point presentation.  
+This update focuses on improving the help files making it easier for users to get off the ground with the zoosystem on their own. Users are invited to explore the sample data, updated exercises, and power-point presentation.  
+
+<b>May 2015; The zoosystem v1.2<b>
+
+This update rolls out a number of significant changes to the zoosystem m-files. A number of bugs have been fixed and the general user experience should be improved
 
