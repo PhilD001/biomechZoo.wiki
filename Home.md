@@ -1,6 +1,10 @@
 **The zoosystem Wiki**
 
-**Summary:**  The Zoosystem is a user-customizable toolbox for the analysis of biomechanical data. Movement data often contain variables recorded over time, for many subjects, groups, or conditions. Sorting, processing, statistical analysis, and visualization of these data is crucial. The zoosystem provides tools to help users achieve these goals. 
+The Zoosystem is a user-customizable toolbox for the analysis of biomechanical data. Movement data often contain variables recorded over time, for many subjects, groups, or conditions. Sorting, processing, statistical analysis, and visualization of these data is crucial. The zoosystem provides tools to help users achieve these goals. 
+
+**Quick look:**  
+Take a look at the main features of the zoosystem by viewing the Zoosystem overview video here
+
 
 **Audience:** The Zoosystem can help those new to programming/biomechanics to quickly process their data by providing a framework from which to create a streamlined processing workflow. Advanced users are encouraged to contribute to the Zoosystem project by providing additional functions. 
 
