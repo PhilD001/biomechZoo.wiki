@@ -1,4 +1,4 @@
-**Zoosystem Publications**
+**biomechZoo Publications**
 
 The following is a list of publications prepared using the Zoosystem toolbox. Please contact us if you would like your publication added to this list. 
 
