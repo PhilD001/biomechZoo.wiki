@@ -7,7 +7,7 @@ Explore the main features of biomechZoo by viewing our overview video <a href= "
 
 **Audience:** biomechZoo  can help those new to programming/biomechanics to quickly process their data by providing a framework from which to create a streamlined processing workflow. Advanced users are encouraged to contribute to the biomechZoo project by providing additional functions. 
 
-**Getting started:** The biomechZoo download contains a number of files to help the user get started with the toolbox. Users may wish to start by reading the powerpoint presentation and conference poster, both found under the 'Help Files' sub folder of the toolbox. Afterwards, users can explore the toolbox using the accompanying sample dataset (~/sample study) and sample processing m-file (~/Help Files/zoo_process_example.m'). Additional help may be obtained by contacting the main author.
+**Getting started:** The biomechZoo download contains a number of files to help the user get started with the toolbox. Users may wish to start by reading the powerpoint presentation and conference poster, both found under the 'Help Files' sub folder of the toolbox. Afterwards, users can explore the toolbox using the accompanying sample dataset (/sample study) and sample processing m-file (/Help Files/zoo_process_example.m'). Additional help may be obtained by contacting the main author.
 
 **Additional Software:** At the moment, biomechZoo only runs on Matlab (The Mathworks Inc., Natick, USA). Users interested in developing a version of biomechZoo to run in an open-source programming environment such as Python could email the main author.  
 
